@@ -6,7 +6,7 @@ this wiki should be treated as documentation.
 
 this wiki will walk you through everything.
 
-## Installation.
+## Installation
 
 to download the package, use `poetry add rdbex` or `pip install rdbex`.
 
