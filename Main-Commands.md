@@ -1,3 +1,5 @@
+> for versions 0.2.x
+
 # `rdbex.set()`
 
 the `set` command allows you to set a key in the Replit database.
